@@ -1,18 +1,28 @@
-//Dialog of the first example is given below.
+#include <iostream>
+#include <string>
+using namespace std;
 
-/*
-Fahsai: Sawadee ka...Can you tell me your name?
-?????: Luke Skywalker
-Fahsai: Wow!!! Luke Skywalker is a really cool name.
-Fahsai: I think you are an Engineering student. What is your student ID?
-Luke Skywalker: 590610999
-Fahsai: I think you may be GEAR 47. I have a free movie ticket for you.
-Fahsai: Let's go to the cinema together!!!
-Fahsai: What movie do you want to watch?
-Luke Skywalker: Star Wars VII
-Fahsai: So....which day are you free to go with me?
-Luke Skywalker: Next Monday
-Fahsai: Next Monday....that is OK!!! I'm looking forward to watching Star Wars VII with you.
-Luke Skywalker: May the Force be with you krub
-Fahsai: 555+ see you Next Monday. Bye Bye \(^ ^)/
-*/
+int main(){
+    string username, studentid, movie, day, sentence;
+    
+    cout << "Fahsai: Sawadee ka...Can you tell me your name?";
+    cout << "\n?????: ";
+    getline(cin, username);
+    cout << "Fahsai: Wow!!! " << username << " is a really cool name.";
+    cout << "\nFahsai: I think you are an Engineering student. What is your student ID?" << "\n";
+    cout << username << ": " << studentid;
+    getline(cin, studentid);
+    cout << "Fahsai: I think you may be GEAR " << (studentid[0] - '1')*10 + (studentid[1] - '2') << ". I have a free movie ticket for you.";
+    cout << "\nFahsai: Let's go to the cinema together!!!";
+    cout << "\nFahsai: What movie do you want to watch?";
+    cout << "\n" << username << ": ";
+    getline(cin, movie);
+    cout << "Fahsai: So....which day are you free to go with me?";
+    cout << "\n" << username << ": ";
+    getline(cin, day);
+    cout << "Fahsai: "<< day << "....that is OK!!! I'm looking forward to watching " << movie << " with you.";
+    cout << "\n" << username << ": ";
+    getline(cin, sentence);
+    cout << "Fahsai: 555+ see you " << day << ". Bye Bye \\(^ ^)/";
+
+}
